@@ -2,9 +2,9 @@
 
 ### 你好，我是 magixx259 👋
 
-我在学机器人电控，喜欢把代码做成手里能握住的东西。最近在做一只体感鼠标，最有意思的问题是，手腕侧着握的时候，怎么让光标依然走直线？
+我从兽医转向农业机械自动化，现在主要学机器人电控。做体感鼠标时，我遇到了一个有趣的问题：手腕侧着握，怎样让光标依然走直线？
 
-**On my workbench** · Motion sensing, motor control and embedded C.
+I work with STM32, motion sensors and motor controllers. You can run all three experiments below without a board.
 
 <p align="center">
   <a href="https://github.com/magixx259/STM32-IMU-AirMouse"><img width="32%" src="./assets/mouse.png" alt="体感鼠标 · STM32 + BMI088"></a>
